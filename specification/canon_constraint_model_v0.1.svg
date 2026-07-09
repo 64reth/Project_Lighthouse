@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="1700" viewBox="0 0 1400 1700" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Canon Constraint Model</title>
+  <desc id="desc">A Visual Interactive Design diagram showing how Canon defines the legal solution space and Imprint selects within it.</desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#111827"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 44px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #475569; }
+      .section { font-family: Arial, Helvetica, sans-serif; font-size: 19px; font-weight: 700; fill: #334155; letter-spacing: 2px; text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #111827; stroke-width: 3; rx: 18; }
+      .box-soft { fill: #eef2ff; stroke: #3730a3; stroke-width: 3; rx: 18; }
+      .box-blue { fill: #eff6ff; stroke: #1d4ed8; stroke-width: 3; rx: 18; }
+      .box-green { fill: #ecfdf5; stroke: #047857; stroke-width: 3; rx: 18; }
+      .box-amber { fill: #fffbeb; stroke: #b45309; stroke-width: 3; rx: 18; }
+      .constraint { fill: #ffffff; stroke: #334155; stroke-width: 3; rx: 26; }
+      .space { fill: #fefce8; stroke: #a16207; stroke-width: 3; rx: 26; }
+      .renderer { fill: #f8fafc; stroke: #334155; stroke-width: 3; rx: 18; }
+      .label { font-family: Arial, Helvetica, sans-serif; font-size: 28px; font-weight: 700; fill: #111827; text-anchor: middle; dominant-baseline: middle; }
+      .small { font-family: Arial, Helvetica, sans-serif; font-size: 21px; fill: #374151; text-anchor: middle; dominant-baseline: middle; }
+      .tiny { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #475569; text-anchor: middle; dominant-baseline: middle; }
+      .body { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #334155; }
+      .body-bold { font-family: Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 700; fill: #111827; }
+      .line { stroke: #111827; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .line-noarrow { stroke: #111827; stroke-width: 3; fill: none; }
+      .dash { stroke: #64748b; stroke-width: 2.5; stroke-dasharray: 10 10; fill: none; }
+      .divider-label { font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #475569; text-anchor: middle; }
+      .caption { font-family: Arial, Helvetica, sans-serif; font-size: 17px; fill: #475569; text-anchor: middle; }
+      .callout { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 18; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="1700"/>
+
+  <text class="title" x="700" y="80" text-anchor="middle">Canon Constraint Model</text>
+  <text class="subtitle" x="700" y="120" text-anchor="middle">The Canon defines the legal solution space; the Imprint selects within it</text>
+
+  <!-- Story -->
+  <text class="section" x="700" y="185">STORY</text>
+  <path class="line" d="M700 205 L700 250"/>
+
+  <rect class="box" x="560" y="255" width="280" height="90"/>
+  <text class="label" x="700" y="300">Story</text>
+  <path class="line" d="M700 347 L700 395"/>
+
+  <!-- Canon -->
+  <rect class="box-soft" x="560" y="400" width="280" height="90"/>
+  <text class="label" x="700" y="445">Canon</text>
+  <path class="line-noarrow" d="M700 492 L700 540"/>
+
+  <!-- Fact categories -->
+  <path class="line-noarrow" d="M700 540 L315 540"/>
+  <path class="line-noarrow" d="M700 540 L1085 540"/>
+  <path class="line-noarrow" d="M315 540 L315 585"/>
+  <path class="line-noarrow" d="M700 540 L700 585"/>
+  <path class="line-noarrow" d="M1085 540 L1085 585"/>
+
+  <rect class="box-blue" x="170" y="590" width="290" height="112"/>
+  <text class="small" x="315" y="626">Character Facts</text>
+  <text class="tiny" x="315" y="660">identity / anatomy / relation</text>
+
+  <rect class="box-blue" x="555" y="590" width="290" height="112"/>
+  <text class="small" x="700" y="626">World Rules</text>
+  <text class="tiny" x="700" y="660">physics / technology / culture</text>
+
+  <rect class="box-blue" x="940" y="590" width="290" height="112"/>
+  <text class="small" x="1085" y="626">Timeline</text>
+  <text class="tiny" x="1085" y="660">events / chronology / cause</text>
+
+  <path class="line-noarrow" d="M315 704 L315 755"/>
+  <path class="line-noarrow" d="M700 704 L700 755"/>
+  <path class="line-noarrow" d="M1085 704 L1085 755"/>
+  <path class="line-noarrow" d="M315 755 L1085 755"/>
+  <path class="line" d="M700 755 L700 810"/>
+
+  <!-- Constraint Space -->
+  <rect class="constraint" x="330" y="815" width="740" height="145"/>
+  <text class="label" x="700" y="860">Canonical Constraint Space</text>
+  <text class="tiny" x="700" y="900">explicit Story truths expressed as mandatory constraints</text>
+  <text class="tiny" x="700" y="930">valid Experiences must satisfy these constraints</text>
+
+  <!-- Divider -->
+  <line class="dash" x1="160" y1="1025" x2="1240" y2="1025"/>
+  <text class="divider-label" x="700" y="1005">BOUNDARY BETWEEN TRUTH AND INTERPRETATION</text>
+
+  <path class="line" d="M700 960 L700 1080"/>
+
+  <!-- Interpretive Space -->
+  <rect class="space" x="300" y="1085" width="800" height="275"/>
+  <text class="label" x="700" y="1130">Interpretive Space</text>
+  <text class="tiny" x="700" y="1162">valid choices not fully specified by the Canon</text>
+
+  <!-- list columns -->
+  <text class="body" x="405" y="1215">• Hair colour range</text>
+  <text class="body" x="405" y="1250">• Facial structure</text>
+  <text class="body" x="405" y="1285">• Voice</text>
+  <text class="body" x="405" y="1320">• Costume detail</text>
+
+  <text class="body" x="770" y="1215">• Cinematography</text>
+  <text class="body" x="770" y="1250">• Lighting</text>
+  <text class="body" x="770" y="1285">• Atmosphere</text>
+  <text class="body" x="770" y="1320">• Emotional emphasis</text>
+
+  <path class="line" d="M700 1362 L700 1415"/>
+
+  <!-- Imprint -->
+  <rect class="box-amber" x="515" y="1420" width="370" height="90"/>
+  <text class="label" x="700" y="1465">Reader’s Imprint</text>
+  <path class="line" d="M700 1512 L700 1555"/>
+
+  <!-- Renderer and Experience -->
+  <rect class="renderer" x="515" y="1560" width="370" height="70"/>
+  <text class="small" x="700" y="1595">Renderer solves for a valid Experience</text>
+
+  <!-- Callout -->
+  <rect class="callout" x="75" y="1400" width="350" height="170"/>
+  <text class="body-bold" x="100" y="1442">Key idea</text>
+  <text class="body" x="100" y="1480">The Renderer is not free</text>
+  <text class="body" x="100" y="1510">to invent new truth.</text>
+  <text class="body" x="100" y="1540">It selects among valid</text>
+  <text class="body" x="100" y="1570">possibilities.</text>
+
+  <text class="caption" x="700" y="1670">Figure 3. The Canon Constraint Model for Visual Interactive Design.</text>
+</svg>
